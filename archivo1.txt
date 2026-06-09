@@ -1,1 +1,3 @@
 Curso de git y github ejercicio
+
+"Esto es parte de la nueva rama, donde se agrego el archivo 2"

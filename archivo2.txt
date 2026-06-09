@@ -1,0 +1,2 @@
+Este archivo 2 es parte de la nueva rama
+despues de agregar el archivo1 a stage, y crear un commit desde VisualStudio Code
